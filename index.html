@@ -12,15 +12,13 @@
             <img class="logo" src="catsu_logo-removebg-preview.png" alt="Catanduanes State University logo">
 
             <h1>LibReturn</h1>
-            <p>
-                Library Management System
-            </p>
+            <p>Library Return &amp; Overdue Management System</p>
             <h2>Admin Login</h2>
             <form id="loginForm">
-                <label>Email: </label>
-                <input id="email" type="email" value="lira@libreturn.com" required /> 
+                <label for="email">Email</label>
+                <input id="email" type="email" value="lira@libreturn.com" required />
 
-                <label>Password</label>
+                <label for="password">Password</label>
                 <input id="password" type="password" value="lira123" required />
 
                 <button class="button" type="submit">Login</button>
@@ -35,13 +33,7 @@
                 <img class="small-logo" src="catsu_logo-removebg-preview.png" alt="Catanduanes State University logo">
                 <div><strong>LibReturn</strong><small>CATSU Library</small></div>
             </div>
-
-            <input
-                id="searchBox"
-                class="search"
-                type="search"
-                placeholder="Search books"
-            />
+            
 
             <nav>
                 <button class="nav-button" data-page="dashboard">Dashboard</button>
@@ -62,17 +54,23 @@
                     <strong id="pageName">Admin Dashboard</strong>
                 </div>
                 <div class="profile">
+                    <button id="resetDataButton" class="small-button" type="button">Reset Default Data</button>
                     <span class="avatar">LR</span> Lira Mae Aguilar
                 </div>
             </header>
-            
+
             <section id="pageContent"></section>
         </main>
     </div>
 
     <div id="message" class="message"></div>
 
+    <script>
+        if (localStorage.getItem("isLoggedIn") === "true") {
+            document.getElementById("loginPage").classList.add("hidden");
+            document.getElementById("appPage").classList.remove("hidden");
+        }
+    </script>
     <script src="script.js"></script>
-
 </body>
 </html>
