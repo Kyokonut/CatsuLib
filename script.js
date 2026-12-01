@@ -503,6 +503,7 @@ function bindDateToolbar() {
 
 function openPage(page) {
     currentPage = page;
+    localStorage.setItem("lastPage", page);
 
     document.getElementById("pageName").textContent = page;
 
@@ -1284,6 +1285,7 @@ document.querySelectorAll("[data-page]").forEach(function(button) {
 });
 
 document.getElementById("resetDataButton").onclick = function() {
+    localStorage.removeItem("lastPage");
     localStorage.removeItem("books");
     localStorage.removeItem("queue");
     localStorage.removeItem("overdueQueue");
