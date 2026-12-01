@@ -426,7 +426,7 @@ function donutStyle(overdue) {
 
     return (
         "--donut-background: conic-gradient(" +
-        "#171a42 0 " +
+        "#2456a6 0 " +
         borrowedEnd +
         "%, " +
         "#e3bd2b " +
