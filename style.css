@@ -2553,3 +2553,25 @@ tbody tr:last-child td {
     .circulation-panel .circulation-donut::after { width: 100px; height: 100px; }
     .donut-center { width: 95px; height: 95px; }
 }
+.recent-activity-panel .activity-item,
+.recent-activity-panel .activity-copy,
+.recent-activity-panel .activity-copy * {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    -webkit-line-clamp: unset !important;
+    white-space: normal !important;
+}
+
+.recent-activity-panel .activity-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    padding: 14px !important;
+}
+
+.recent-activity-panel .activity-copy {
+    flex: 1 !important;
+    min-width: 0 !important;
+    line-height: 1.5 !important;
+}
