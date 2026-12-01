@@ -1502,10 +1502,6 @@ tbody tr:last-child td {
     letter-spacing: .35px;
 }
 
-tbody tr:first-child .queue-position {
-    color: #49319a;
-    background: #eee9ff;
-}
 
 .borrow-book-picker {
     position: relative;
